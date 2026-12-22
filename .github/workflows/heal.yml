@@ -1,7 +1,6 @@
 name: HEAL
 on:
-  schedule:
-    - cron: "0 1,9,17 * * *"    # 08h, 16h, 24h giờ VN — 3 lần/ngày
+  # Tắt tự chạy (22/12/2026) để tiết kiệm phút Actions. Chạy tay: tab Actions > chọn workflow > Run workflow.
   workflow_dispatch: {}          # cho phép bấm chạy tay
 permissions:
   contents: write
